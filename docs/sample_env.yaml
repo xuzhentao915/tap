@@ -1,0 +1,14 @@
+# Sample Environment Configuration for TAP CLI
+# Usage: tap load sample_collection.yaml --env sample_env.yaml
+
+# Base URLs
+base_url: https://api.example.com
+api_version: v2
+
+# Authentication
+auth_token: your-auth-token-here
+api_key: your-api-key-here
+
+# Feature flags
+enable_logging: true
+debug_mode: false

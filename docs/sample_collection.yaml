@@ -1,0 +1,36 @@
+# Sample TAP Collection - JSONPlaceholder API
+# Usage: tap load sample_collection.yaml
+
+requests:
+  - name: Get all posts
+    method: GET
+    url: https://jsonplaceholder.typicode.com/posts
+
+  - name: Get single post
+    method: GET
+    url: https://jsonplaceholder.typicode.com/posts/1
+
+  - name: Create new post
+    method: POST
+    url: https://jsonplaceholder.typicode.com/posts
+    headers:
+      Content-Type: application/json
+    body:
+      title: "TAP CLI Test"
+      body: "Testing the TAP CLI tool"
+      userId: 1
+
+  - name: Update post
+    method: PUT
+    url: https://jsonplaceholder.typicode.com/posts/1
+    headers:
+      Content-Type: application/json
+    body:
+      id: 1
+      title: "Updated Title"
+      body: "Updated body content"
+      userId: 1
+
+  - name: Delete post
+    method: DELETE
+    url: https://jsonplaceholder.typicode.com/posts/1
